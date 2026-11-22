@@ -2,7 +2,7 @@
 
 ## Propósito de la aplicación
 
-El programa genera la evidencia computacional utilizada en la monografía de Física del IB. No es un adorno visual: cada módulo produce variables, tablas y gráficas que responden a una parte concreta de la pregunta de investigación.
+El programa genera la evidencia computacional utilizada en la monografía de Física del IB, cada módulo produce variables, tablas y gráficas que responden a una parte concreta de la pregunta de investigación.
 
 1. **Módulo orbital:** integra una órbita kepleriana con Euler explícito, RK4 y Velocity-Verlet; mide conservación, cierre orbital y reversibilidad numérica.
 2. **Módulo de Ehrenfest:** simula una distribución de partículas entre dos compartimentos; calcula multiplicidad, entropía, relajación, fluctuaciones y probabilidad estacionaria de macroestados.
